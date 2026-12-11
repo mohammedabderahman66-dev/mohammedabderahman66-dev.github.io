@@ -81,3 +81,18 @@ git push origin main
 
 إذا طلب GitHub مصادقة، استخدم تسجيل الدخول الآمن عبر `gh auth login`؛ لا تضع رمز الوصول في ملف داخل المستودع.
 
+
+## النصوص بلغتين
+
+عند اعتماد مشروع جديد، أضف عنواناً ووصفاً بالعربية والإنجليزية. الصيغة المفضلة:
+
+```json
+{
+  "title": { "ar": "اسم المشروع", "en": "Project name" },
+  "description": { "ar": "وصف موجز.", "en": "A short description." },
+  "category": "web",
+  "url": ""
+}
+```
+
+يمكن استخدام `titleAr` و`titleEn` و`descriptionAr` و`descriptionEn` بدلاً من الكائنين. أضف روابط متعددة اختيارياً في `links`، مع `label` ثنائي اللغة و`url` لكل رابط. تظل `data/projects.json` و`data/links.json` مصدر المحتوى، ولا تُضف أي مشروع أو عنوان عام دون اعتماده.

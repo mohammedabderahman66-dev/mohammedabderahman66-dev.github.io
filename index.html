@@ -4,123 +4,73 @@
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <meta name="theme-color" content="#050505">
-    <meta name="description" content="عبد الرحمن — مطوّر تطبيقات أندرويد وويب وأدوات برمجية.">
+    <meta name="description" content="عبد الرحمن — مطوّر أندرويد وويب وأدوات برمجية.">
     <meta property="og:type" content="website">
     <meta property="og:title" content="عبد الرحمن — مطوّر مستقل">
     <meta property="og:description" content="تطبيقات أندرويد، تطبيقات ويب، وأدوات برمجية.">
-    <meta property="og:image" content="assets/preview.svg">
+    <meta property="og:image" content="assets/avatar.jpg">
     <meta property="og:locale" content="ar_AR">
     <title>عبد الرحمن — مطوّر مستقل</title>
-    <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+    <link rel="icon" href="assets/avatar.jpg" type="image/jpeg">
     <link rel="stylesheet" href="styles.css">
+    <script src="assets/vendor/lucide-0.468.0.min.js" defer></script>
+    <script src="assets/vendor/motion-12.23.24.js" defer></script>
     <script src="app.js" defer></script>
   </head>
   <body>
-    <header class="site-header">
-      <a class="wordmark" href="#home" aria-label="عبد الرحمن، إلى بداية الصفحة">عبد الرحمن<span>·</span></a>
-      <nav aria-label="التنقل الرئيسي">
-        <a href="#about">نبذة</a>
-        <a href="#projects">المشاريع</a>
-        <a href="#contact">تواصل</a>
-      </nav>
-      <a class="header-contact" href="mailto:mohammedabderahman66@gmail.com">تواصل معي <span aria-hidden="true">↗</span></a>
-    </header>
-
-    <main>
-      <section class="hero section-wrap" id="home" aria-labelledby="hero-title">
-        <div class="hero-copy">
-          <p class="eyebrow"><span class="status-dot"></span> مطوّر مستقل · أندرويد وويب</p>
-          <h1 id="hero-title">أصنع أدوات<br>تجعل <span>الأفكار</span> أقرب.</h1>
-          <p class="hero-description">أنا عبد الرحمن. أبني تطبيقات وتجارب رقمية عملية، باهتمام بالتفاصيل وبالعربية من البداية.</p>
-          <a class="primary-button" href="#projects">استكشف مشاريعي <span aria-hidden="true">↓</span></a>
-          <p class="hero-note">تطبيقات أندرويد <i>·</i> تطبيقات ويب <i>·</i> أدوات برمجية</p>
-        </div>
-        <div class="hero-art" aria-hidden="true">
-          <div class="orb orb-large">
-            <svg viewBox="0 0 420 420" focusable="false">
-              <defs>
-                <radialGradient id="orbBase" cx="33%" cy="24%" r="78%">
-                  <stop offset="0" stop-color="#f3f3f5" stop-opacity=".88"/>
-                  <stop offset=".17" stop-color="#9b9ba0" stop-opacity=".62"/>
-                  <stop offset=".36" stop-color="#18191d" stop-opacity=".94"/>
-                  <stop offset=".62" stop-color="#020203"/>
-                  <stop offset=".83" stop-color="#141519"/>
-                  <stop offset="1" stop-color="#55565b"/>
-                </radialGradient>
-                <linearGradient id="orbRim" x1=".08" y1=".12" x2=".9" y2=".88">
-                  <stop stop-color="#fff" stop-opacity=".92"/>
-                  <stop offset=".22" stop-color="#77787e" stop-opacity=".34"/>
-                  <stop offset=".52" stop-color="#08090b" stop-opacity=".05"/>
-                  <stop offset=".82" stop-color="#b9bbc1" stop-opacity=".52"/>
-                  <stop offset="1" stop-color="#fff" stop-opacity=".86"/>
-                </linearGradient>
-                <linearGradient id="orbStreak" x1=".12" y1="0" x2=".88" y2="1">
-                  <stop stop-color="#fff" stop-opacity=".93"/>
-                  <stop offset=".15" stop-color="#d9dadd" stop-opacity=".52"/>
-                  <stop offset=".4" stop-color="#17181b" stop-opacity=".08"/>
-                  <stop offset=".74" stop-color="#050608" stop-opacity=".02"/>
-                  <stop offset="1" stop-color="#bfc1c6" stop-opacity=".72"/>
-                </linearGradient>
-                <clipPath id="orbClip"><circle cx="210" cy="210" r="195"/></clipPath>
-              </defs>
-              <circle cx="210" cy="210" r="199" fill="#07080a" stroke="url(#orbRim)" stroke-width="6"/>
-              <circle cx="210" cy="210" r="194" fill="url(#orbBase)"/>
-              <g clip-path="url(#orbClip)">
-                <path d="M5 176 C38 98 99 53 168 39 C214 30 277 42 323 73 C285 63 251 66 222 80 C174 102 159 137 133 167 C105 199 60 214 5 205Z" fill="#f2f2f4" opacity=".77"/>
-                <path d="M-8 168 C34 95 92 50 164 37 C224 25 297 46 341 83 C286 66 252 73 218 91 C175 114 157 150 130 180 C98 214 47 222 -8 213" fill="none" stroke="url(#orbStreak)" stroke-width="13"/>
-                <path d="M53 236 C119 270 215 295 319 279 C354 273 383 258 414 235 C380 280 339 310 289 321 C204 342 113 311 60 276 C40 263 28 252 20 238Z" fill="none" stroke="url(#orbStreak)" stroke-width="12"/>
-                <path d="M67 247 C133 280 224 298 309 285 C350 278 382 259 411 239" fill="none" stroke="#d7d9de" stroke-opacity=".42" stroke-width="3"/>
-                <ellipse cx="189" cy="376" rx="99" ry="22" fill="#000" opacity=".78"/>
-                <path d="M20 195 C16 258 48 325 98 365" fill="none" stroke="#fff" stroke-opacity=".2" stroke-width="5"/>
-              </g>
-              <circle cx="210" cy="210" r="195" fill="none" stroke="url(#orbRim)" stroke-width="4" opacity=".78"/>
-            </svg>
+    <main class="profile-shell" id="home">
+      <header class="profile-header">
+        <div class="identity">
+          <div class="avatar-wrap"><img class="avatar" src="assets/avatar.jpg" alt="" width="64" height="64"></div>
+          <div class="identity-copy">
+            <h1 id="profile-name">عبد الرحمن</h1>
+            <p data-i18n="tagline">مطوّر أندرويد وويب وأدوات برمجية</p>
           </div>
-          <div class="orb orb-small"></div>
-          <div class="art-caption"><span></span> فكرة تتحول إلى تجربة</div>
         </div>
-        <a class="scroll-hint" href="#about" aria-label="انتقل إلى النبذة"><span></span> مرّر لاكتشاف المزيد</a>
-      </section>
+        <button class="language-toggle" id="language-toggle" type="button" aria-label="Switch to English" lang="en">EN</button>
+      </header>
 
-      <section class="about section-wrap" id="about" aria-labelledby="about-title">
-        <div class="section-label"><span>01</span> نبذة</div>
-        <div class="about-content">
-          <h2 id="about-title">أحوّل الأفكار إلى<br><span class="muted">شيء تستخدمه كل يوم.</span></h2>
-          <p>أعمل على تطبيقات أندرويد والويب وأدوات برمجية صغيرة تحل مشكلات حقيقية. أحب الواجهات الواضحة، التجارب السريعة، والمنتجات التي تعمل بسلاسة حتى على الأجهزة البسيطة.</p>
-          <div class="field-tags"><span>Android</span><span>Web</span><span>Developer tools</span></div>
-        </div>
-      </section>
+      <nav class="tabs" role="tablist" aria-label="التنقل الرئيسي" data-i18n-aria="navLabel">
+        <button class="tab is-active" id="tab-projects" type="button" role="tab" aria-selected="true" aria-controls="panel-projects" data-tab="projects" data-i18n="projects">المشاريع</button>
+        <button class="tab" id="tab-links" type="button" role="tab" aria-selected="false" aria-controls="panel-links" data-tab="links" tabindex="-1" data-i18n="links">الروابط</button>
+        <button class="tab" id="tab-about" type="button" role="tab" aria-selected="false" aria-controls="panel-about" data-tab="about" tabindex="-1" data-i18n="about">عني</button>
+        <span class="tab-indicator" aria-hidden="true"></span>
+      </nav>
 
-      <section class="projects section-wrap" id="projects" aria-labelledby="projects-title">
-        <div class="section-heading">
-          <div><div class="section-label"><span>02</span> أعمال مختارة</div><h2 id="projects-title">مشاريع <span class="muted">أعمل عليها</span></h2></div>
-          <p>مساحة لأفكار تتحول إلى منتجات.</p>
+      <section class="tab-panel is-current" id="panel-projects" role="tabpanel" aria-labelledby="tab-projects" tabindex="0">
+        <div class="panel-heading">
+          <h2 data-i18n="projectsTitle">المشاريع</h2>
         </div>
-        <div class="filter-bar" role="group" aria-label="تصفية المشاريع">
-          <button type="button" class="filter-button is-active" data-filter="all" aria-pressed="true">الكل</button>
-          <button type="button" class="filter-button" data-filter="android" aria-pressed="false">أندرويد</button>
-          <button type="button" class="filter-button" data-filter="web" aria-pressed="false">ويب</button>
-          <button type="button" class="filter-button" data-filter="tools" aria-pressed="false">أدوات</button>
+        <div class="filter-bar" role="group" aria-label="تصفية المشاريع" data-i18n-aria="filterLabel">
+          <button type="button" class="filter-button is-active" data-filter="all" aria-pressed="true" data-i18n="all">الكل</button>
+          <button type="button" class="filter-button" data-filter="android" aria-pressed="false" data-i18n="android">أندرويد</button>
+          <button type="button" class="filter-button" data-filter="web" aria-pressed="false" data-i18n="web">ويب</button>
+          <button type="button" class="filter-button" data-filter="tools" aria-pressed="false" data-i18n="tools">أدوات</button>
         </div>
         <p class="data-error" id="projects-error" role="alert" hidden></p>
-        <div class="project-grid" id="project-grid" aria-live="polite"></div>
+        <div class="project-list" id="project-list" aria-live="polite"></div>
       </section>
 
-      <section class="contact section-wrap" id="contact" aria-labelledby="contact-title">
-        <div class="section-label"><span>03</span> تواصل</div>
-        <div class="contact-main">
-          <h2 id="contact-title">لديك فكرة؟<br><span class="muted">لنتحدث عنها.</span></h2>
-          <a class="mail-link" href="mailto:mohammedabderahman66@gmail.com">mohammedabderahman66@gmail.com <span aria-hidden="true">↗</span></a>
+      <section class="tab-panel" id="panel-links" role="tabpanel" aria-labelledby="tab-links" tabindex="0" hidden>
+        <div class="panel-heading"><h2 data-i18n="linksTitle">روابط</h2></div>
+        <p class="panel-note" data-i18n="linksIntro">أماكن أخرى أشارك فيها عملي.</p>
+        <p class="data-error" id="links-error" role="alert" hidden></p>
+        <div class="link-list" id="link-list"></div>
+      </section>
+
+      <section class="tab-panel about-panel" id="panel-about" role="tabpanel" aria-labelledby="tab-about" tabindex="0" hidden>
+        <div class="panel-heading"><h2 data-i18n="aboutTitle">عني</h2></div>
+        <p class="about-copy" data-i18n="bio">أبني تطبيقات أندرويد والويب وأدوات برمجية عملية، مع اهتمام بالواجهات الواضحة والتجارب السلسة.</p>
+        <div class="about-tags" aria-label="مجالات العمل" data-i18n-aria="fieldsLabel">
+          <span>Android</span><span>Web</span><span data-i18n="developerTools">أدوات برمجية</span>
         </div>
-        <div class="contact-orb" aria-hidden="true"></div>
+        <a class="email-link" href="mailto:mohammedabderahman66@gmail.com"><i data-lucide="mail" aria-hidden="true"></i><span>mohammedabderahman66@gmail.com</span></a>
       </section>
-    </main>
 
-    <footer class="site-footer section-wrap">
-      <a class="wordmark" href="#home">عبد الرحمن<span>·</span></a>
-      <div class="social-links" id="social-links" aria-label="روابط أخرى"></div>
-      <p>© <span id="year"></span> عبد الرحمن. صُنع بعناية.</p>
-      <p class="data-error footer-error" id="links-error" role="alert" hidden></p>
-    </footer>
+      <footer class="profile-footer">
+        <span>© <span id="year"></span> <span data-i18n="name">عبد الرحمن</span></span>
+        <span class="footer-mark" aria-hidden="true"></span>
+      </footer>
+    </main>
   </body>
 </html>
