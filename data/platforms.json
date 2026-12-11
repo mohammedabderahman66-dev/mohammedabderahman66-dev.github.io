@@ -1,0 +1,19 @@
+[
+  {
+    "id": "warsha",
+    "title": { "ar": "ورشة", "en": "Warsha" },
+    "description": {
+      "ar": "تطبيقات أندرويد وكوتلين.",
+      "en": "Android and Kotlin apps."
+    },
+    "icon": "panels-top-left",
+    "url": "https://github.com/mohammedabderahman66-dev/warsha"
+  },
+  {
+    "id": "web-apps",
+    "title": { "ar": "منصة تطبيقات الويب", "en": "Web apps platform" },
+    "description": { "ar": "مساحة قيد الإعداد.", "en": "A space in the works." },
+    "icon": "globe-2",
+    "url": ""
+  }
+]

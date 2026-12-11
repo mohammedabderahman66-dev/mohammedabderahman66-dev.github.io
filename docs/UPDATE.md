@@ -1,98 +1,56 @@
 # تحديث الموقع
 
-عدّل `data/projects.json` للمشاريع و`data/links.json` للروابط. لا حاجة إلى تعديل HTML أو JavaScript لإضافة بطاقة أو رابط. لا تنشر مشروعاً أو رابطاً قبل اعتماده من عبد الرحمن.
+الموقع ثابت ولا يحتاج إلى بناء. شغّل `python3 -m http.server 8000` من جذر المستودع ثم افتح `http://localhost:8000`.
 
-## قبل التعديل
+## المنصات
 
-إذا كنت تعدّل نسخة موجودة على GitHub من جهاز آخر، اسحب آخر التغييرات أولاً لتجنب الكتابة فوق عمل حديث:
+أضف عنصراً واحداً إلى `data/platforms.json` لإضافة بطاقة. الحقول المطلوبة:
 
-```sh
-git pull --rebase origin main
+```json
+{
+  "id": "web-apps",
+  "title": { "ar": "الاسم بالعربية", "en": "English name" },
+  "description": { "ar": "وصف موجز.", "en": "A short description." },
+  "icon": "globe-2",
+  "url": "https://example.com"
+}
 ```
 
-## إضافة مشروع أو تعديله
+استخدم رابطاً مؤكداً. إذا لم يكن للمنصة رابط بعد، اترك `url` كسلسلة فارغة فتظهر «قريباً». الاسم الظاهر يأتي من `title` داخل البيانات، ويمكن تغيير الاسم من هناك وحده.
 
-أضف عنصراً إلى قائمة `data/projects.json`:
+## المشاريع
+
+تُعرض الأدوات البرمجية فقط في لوحة المشاريع؛ تطبيقات أندرويد مكانها لوحة المنصات. لا تضف مشروعاً قبل اعتماد ظهوره ووصفه ورابطه. أضف العناصر المعتمدة إلى `data/projects.json`:
 
 ```json
 [
   {
-    "title": "اسم المشروع",
-    "description": "وصف موجز معتمد لما يفعله المشروع.",
-    "category": "android",
-    "url": "https://example.com",
-    "mark": "م"
+    "title": { "ar": "اسم الأداة", "en": "Tool name" },
+    "description": { "ar": "وصف موجز.", "en": "A short description." },
+    "category": "tools",
+    "icon": "terminal",
+    "url": "https://github.com/account/repository"
   }
 ]
 ```
 
-القيم المسموحة في `category`: `android` أو `web` أو `tools`. اجعل `url` رابطاً عاماً معتمداً؛ إذا لم يتوفر رابط، استخدم `"url": ""` وستظهر عبارة «قريباً». احذف `mark` إن لم تحتج إلى حرف رمزي.
+عند خلو الملف من الأدوات، تعرض اللوحة سطراً هادئاً بدل بطاقة فارغة.
 
-تأكد من صحة JSON: استخدم علامات اقتباس مزدوجة، ولا تضع فاصلة بعد العنصر الأخير. عند وجود أكثر من مشروع افصل العناصر بفاصلة.
+## روابط التواصل
 
-## إضافة رابط أو تعديله
+حدّث `data/links.json`. لكل عنصر `label` (نص أو كائن بلغتين)، و`url`، و`icon`. يدعم الرابط `https://` أو `mailto:`. تُعرض الروابط نفسها في لوحة «عني».
 
-أضف عنصراً إلى قائمة `data/links.json`:
+## الصورة
 
-```json
-[
-  { "label": "GitHub", "url": "https://github.com/your-account" },
-  { "label": "رابط آخر", "url": "https://example.com" }
-]
-```
+استبدل `assets/avatar.png` وحده بملف PNG جديد بقياس 1200×630، مع وضع الشخصية في منتصف الصورة. هذا الملف نفسه مصدر صورة الصفحة، وأيقونة التبويب (عبر `assets/favicon.svg`)، وصورة Open Graph/Twitter؛ لا توجد نسخة صورة منفصلة تحتاج إلى مزامنة. حافظ على الألوان والشكل المطلوبين عند تجهيز الصورة الجديدة.
 
-تدعم الروابط عناوين `https://` و`http://` فقط.
+## الخطوط والمكتبات
 
-## من الحاسوب
+الخطوط المحلية في `assets/fonts/` والخطوط المطلوبة ونسخ المكتبات محددة في `styles.css` و`index.html`. لا تضف مكتبات خارجية أو مكتبة لا تستخدمها الصفحة. تراخيص الخطوط محفوظة في مجلد الخطوط.
 
-بعد حفظ التغييرات:
+## قبل النشر
 
-```sh
-git pull --rebase origin main
-git add data/projects.json data/links.json
-git commit -m "تحديث المشاريع والروابط"
-git push origin main
-```
-
-## من الهاتف عبر متصفح GitHub
-
-1. افتح مستودع الموقع على GitHub ثم افتح `data/projects.json` أو `data/links.json`.
-2. اضغط زر القلم لتحرير الملف. إذا كنت تستخدم نسخة محلية أو محرر Codespaces، نفّذ `git pull --rebase origin main` قبل التعديل.
-3. أضف العنصر مع الحفاظ على صيغة JSON، ثم راجع التغييرات.
-4. احفظ التعديل برسالة commit واضحة إلى فرع `main`.
-5. انتظر تحديث GitHub Pages، ثم افتح الموقع من الهاتف للتأكد من ظهور التعديل.
-
-## من الهاتف عبر Termux
-
-```sh
-pkg install git
-git clone https://github.com/mohammedabderahman66-dev/mohammedabderahman66-dev.github.io.git
-cd mohammedabderahman66-dev.github.io
-git pull --rebase origin main
-```
-
-حرّر ملف JSON بمحرر نصوص، ثم احفظ وادفع التغيير:
-
-```sh
-git add data/projects.json data/links.json
-git commit -m "تحديث المشاريع والروابط"
-git push origin main
-```
-
-إذا طلب GitHub مصادقة، استخدم تسجيل الدخول الآمن عبر `gh auth login`؛ لا تضع رمز الوصول في ملف داخل المستودع.
-
-
-## النصوص بلغتين
-
-عند اعتماد مشروع جديد، أضف عنواناً ووصفاً بالعربية والإنجليزية. الصيغة المفضلة:
-
-```json
-{
-  "title": { "ar": "اسم المشروع", "en": "Project name" },
-  "description": { "ar": "وصف موجز.", "en": "A short description." },
-  "category": "web",
-  "url": ""
-}
-```
-
-يمكن استخدام `titleAr` و`titleEn` و`descriptionAr` و`descriptionEn` بدلاً من الكائنين. أضف روابط متعددة اختيارياً في `links`، مع `label` ثنائي اللغة و`url` لكل رابط. تظل `data/projects.json` و`data/links.json` مصدر المحتوى، ولا تُضف أي مشروع أو عنوان عام دون اعتماده.
+1. اعرض لقطة هاتف للرئيسية ولوحات المنصات والمشاريع وعني بالعربية والإنجليزية، وانتظر الموافقة.
+2. افحص `git status` و`git ls-files` قبل كل `push`.
+3. تأكد أن `private/` و`.env*` غير متتبعة، وافحص الملفات العامة بحثاً عن الأسرار.
+4. لا تضف مشاريع أو روابط عامة غير معتمدة.

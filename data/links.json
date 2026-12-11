@@ -1,6 +1,12 @@
 [
   {
+    "label": { "ar": "البريد الإلكتروني", "en": "Email" },
+    "icon": "mail",
+    "url": "mailto:mohammedabderahman66@gmail.com"
+  },
+  {
     "label": "GitHub",
+    "icon": "github",
     "url": "https://github.com/mohammedabderahman66-dev"
   }
 ]
